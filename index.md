@@ -1,6 +1,6 @@
 **Mandate Privacy Policy**
 
-**App name: Mandate
+**App name: Mandate 
 Package name: com.ibnzahoor.mandate
 Developer: [Ibn Zahoor]
 Contact email: [multazimpatel97@proton.me]
